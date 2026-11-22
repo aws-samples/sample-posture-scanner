@@ -1,4 +1,4 @@
-# Sample: AWS posture, repository, and Bedrock GenAI security scanner
+#  AWS posture, repository, and Bedrock GenAI Security Scanner
 
 `aws-posture` is a cross-platform security assessment CLI with three separate
 workflows:
